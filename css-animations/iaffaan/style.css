@@ -1,0 +1,78 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #271946, #0e0c20 68%);
+}
+
+main {
+  display: grid;
+  justify-items: center;
+  gap: 4vmin;
+}
+
+.orbit {
+  width: min(62vmin, 340px);
+  aspect-ratio: 1;
+  position: relative;
+  animation: spin 6s linear infinite;
+}
+
+/* Each ellipse pivots around the same center, one twelfth of a turn apart. */
+i {
+  position: absolute;
+  inset: 3% 34% 47%;
+  border: clamp(2px, 0.55vmin, 4px) solid #ffa077;
+  border-bottom-color: #ff638a;
+  border-radius: 50%;
+  transform-origin: 50% 94%;
+  rotate: calc(var(--index) * 30deg);
+  animation: breathe 3s cubic-bezier(.55, 0, .45, 1) infinite;
+  animation-delay: calc(var(--index) * -0.25s);
+}
+
+i:nth-child(1)  { --index: 0; }
+i:nth-child(2)  { --index: 1; }
+i:nth-child(3)  { --index: 2; }
+i:nth-child(4)  { --index: 3; }
+i:nth-child(5)  { --index: 4; }
+i:nth-child(6)  { --index: 5; }
+i:nth-child(7)  { --index: 6; }
+i:nth-child(8)  { --index: 7; }
+i:nth-child(9)  { --index: 8; }
+i:nth-child(10) { --index: 9; }
+i:nth-child(11) { --index: 10; }
+i:nth-child(12) { --index: 11; }
+
+.orbit::after {
+  content: '';
+  position: absolute;
+  inset: 45%;
+  border-radius: 50%;
+  background: #ffefbd;
+  box-shadow: 0 0 28px #ff9966;
+}
+
+span {
+  color: #ffddc7;
+  font: 600 12px/1.5 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .4em;
+  padding-left: .4em;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes breathe {
+  0%, 100% { transform: rotate(-18deg) scale(.64); opacity: .4; }
+  50% { transform: rotate(18deg) scale(1); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit, i { animation: none; }
+}
