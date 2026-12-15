@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyscope · Keyboard event visualizer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Keyscope</h1>
+      <span id="status">Listening</span>
+    </header>
+    <p>Press a key to inspect its keyboard event.</p>
+    <section aria-label="Latest key" aria-live="polite">
+      <kbd id="cap">?</kbd>
+      <dl>
+        <dt>event.key</dt>
+        <dd id="key">—</dd>
+        <dt>event.code</dt>
+        <dd id="code">—</dd>
+      </dl>
+    </section>
+    <h2>Modifiers</h2>
+    <div id="modifiers">
+      <kbd data-mod="Control">Ctrl</kbd>
+      <kbd data-mod="Shift">Shift</kbd>
+      <kbd data-mod="Alt">Alt</kbd>
+      <kbd data-mod="Meta">Meta</kbd>
+    </div>
+    <h2>History <small>Newest first</small></h2>
+    <ol aria-label="Last five keys">
+      <li>—</li><li>—</li><li>—</li><li>—</li><li>—</li>
+    </ol>
+    <footer>WD–03 <span>Local only · Refresh to clear</span></footer>
+  </main>
+</body>
+</html>
