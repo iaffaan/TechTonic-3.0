@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header><span>&lt;/&gt;</span> GITHUB PROFILE FINDER</header>
+    <h1>Find a developer<span>.</span></h1>
+    <form>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+      <input aria-label="GitHub username" placeholder="Enter a GitHub username" autocapitalize="none" spellcheck="false">
+      <button>Search</button>
+    </form>
+    <section aria-live="polite" aria-atomic="true">
+      <div id="message"></div>
+      <article hidden>
+        <div class="cover"></div>
+        <div class="content">
+          <img width="96" height="96" alt="">
+          <h2></h2>
+          <div id="login"></div>
+          <p></p>
+          <dl>
+            <div><dt>Public repos</dt><dd></dd></div>
+            <div><dt>Followers</dt><dd></dd></div>
+            <div><dt>Following</dt><dd></dd></div>
+          </dl>
+          <a target="_blank" rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
