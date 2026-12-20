@@ -1,0 +1,39 @@
+BEACON | Wick and the Lens Mite
+
+Wick is a little lamp keeper. The mite wants the light inside his helmet.
+Both sprites use a 32 x 32 transparent canvas so one tile and one scale work
+for both. Wick's boots sit near the bottom. The mite leaves more air underneath
+so it floats without a special drawing offset. At 1x the scarf is a single
+gesture. At 4x with nearest-neighbour scaling its forked tail becomes visible.
+Adding fingers or teeth at this resolution would compete with the eyes.
+
+A silhouette is the solid shape left when all internal detail disappears.
+Wick has a loop on a round helmet, two planted feet and a scarf trailing left.
+The mite spreads sideways, with raised hooks and pointed legs converging on
+its prey. Even in solid black the gap between the boots distinguishes Wick
+from the suspended body. The helmet suggests protection, the hooks a trap.
+
+Sweetie 16 by GrafxKid
+https://lospec.com/palette-list/sweetie-16
+
+The cool cyan and blue of the keeper contrast with the orange and red of
+the mite. Both borrow the same gold. On Wick it is the scarf and lamp loop,
+on the mite it draws attention to the eye. A dark violet rim (#1a1c2c)
+keeps both readable against lighter tiles without introducing pure black.
+Pale eye reflections sit beside deep blue pupils or visor pixels.
+
+The helmet curves from a small off-white glint at upper left through cyan
+and blue to shaded teal. On the horns, yellow turns orange, then red and
+purple. This change of hue with value is hue shifting. The cooler purple
+makes the shaded base recede while the tip looks lit.
+
+A pixel cluster is a connected patch that reads as one mark. The visor
+uses one long dark cluster, broken by two square lights. Stray dots here
+would look like extra eyes. Dithering alternates two colours so they blend
+at viewing distance. It could suggest worn metal on a larger helmet.
+Here even a two-row checkerboard would take up much of the visor, so the
+shading uses solid bands instead.
+
+Production note
+AI-assisted original pixel grids exported directly as PNGs with Python.
+No Pixelorama editing pass has been made.
