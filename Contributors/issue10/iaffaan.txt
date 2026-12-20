@@ -1,0 +1,58 @@
+ULTRAKILL Prelude | 0-1 Into the Fire
+AI-assisted design study based on published mechanics. Playtest pending.
+
+1. Why advancing can be safer
+
+A wounded player has a strange choice. Backing away gives more time to
+read a projectile, but shooting a Filth from across the room leaves the
+blood where the enemy died. Closing the gap before firing turns the same
+shot into a chance to heal. A pack of melee enemies becomes a resource
+as well as a threat. The useful distance keeps changing with health.
+
+Strafing takes the player away from the line an enemy aimed down.
+Sliding through a gap can also line up several targets for the revolver's
+piercing shot. The style meter gives an immediate reason to try a different
+kill, even when a safe sequence would clear the room. Speed has a cost:
+a slide that carries the player past the blood can waste a good kill.
+
+2. The return shot
+
+Against the Malicious Face in 0-1, the important distinction is between
+the incoming volley and the charged beam. Face an approaching projectile,
+aim back at the boss and punch with the Feedbacker just before contact.
+A successful return can explode against the boss and damage it. Swing
+too early and the punch finishes before the projectile arrives. Simply
+punching at a distant beam is a different proposition.
+
+The volley doubles as a timing cue. Its approach gives time to predict
+contact, the brief hit pause marks the instant of success, and the reversed
+flight shows exactly who caused the damage. Dodging ends with safety.
+A parry ends with the attacker paying for the attack.
+
+3. The floor is a weapon
+
+Breaking glass beneath a group turns one shot into several falls. Doing
+it early can remove a route the player still needs. The interesting decision
+is when to fire, especially with a group of Filth following the player.
+A grinder makes that decision about direction as well. A push toward an
+empty wall buys time. The same push toward the blades can finish a fight.
+The moving enemies give a fixed hazard a changing area of influence.
+
+4. Feedback and a design takeaway
+
+Melee pursuit bunches enemies together while ranged attacks force lateral
+movement. A charged revolver shot rewards finding the right angle through
+that moving crowd. Its rising charge sound lets the player watch the crowd
+instead of a gauge. A sharp report, a visible trail and a burst of blood
+then answer three questions: did it fire, where did it go, and did it hit?
+
+The standout design choice is the return shot. In a cover shooter an enemy
+volley often interrupts the player's attack. Here it can supply the next one.
+For a prototype, give a single slow projectile a distinct approach sound,
+a short contact pause and a clear reversal. Test whether a new player can
+tell a successful parry from a near miss without reading a tutorial.
+
+References
+https://hakita.itch.io/ultrakill-prelude
+https://ultrakill.wiki.gg/wiki/Malicious_Face
+https://github.com/opencodeiiita/TechTonic-3.0/issues/288
