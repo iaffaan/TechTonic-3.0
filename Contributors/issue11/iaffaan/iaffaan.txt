@@ -1,0 +1,37 @@
+BEACON | Keeper's lantern
+Original AI-assisted Blender 4.3.2 project built with bpy.
+
+The lamp is a checkpoint for Wick. Its bright core and raised carrying loop
+make the prop readable even when the brass fittings disappear at a distance.
+
+Construction
+The foot and roof use opposing tapered twelve-sided forms. Six vertical rods
+repeat around the core, each with a brass socket at both ends. Two narrow
+hoops protect the light. Four bevelled squares rotated 45 degrees make the
+front badge. The dark outer square keeps the gold legible against the glow.
+Small bevels catch the studio lights without rounding off the roof profile.
+
+UVs
+A UV map gives mesh corners two coordinates on a flat image. On a cylinder
+the cap and wall need different projections. A shared projection would
+collapse one of them to a line. The turned pieces have seams around their
+caps and a longitudinal cut where possible along the back. Smart UV Project
+split the geometry by angle for the final islands, independently of the
+marked seams. The bevels remain live.
+
+The narrow collars and broad roof needed comparable texture scale. Applying
+scale before projection, averaging island scale and packing the pieces together
+with a 0.003 margin kept the grain from changing abruptly between parts.
+Blender's Select Overlap check found no overlapping UVs on the prop after
+reopening the file. The untextured studio floor is excluded.
+
+Surface and lighting
+Both 512-square maps were generated from seeded noise and sinusoidal bands.
+BrushedMetal multiplies the base tint of the brass, iron and enamel.
+Roughness varies reflection sharpness. Both files are packed and supplied in
+Textures. The core uses amber emission. A warm key, cool rim and soft fill
+separate the dark cage from the background in the orthographic Cycles render.
+
+The hardest balance was keeping the cage readable without hiding the light.
+Spacing the rods around the sides leaves a clear front opening for the badge.
+No external models or textures were used.
